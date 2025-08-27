@@ -1,0 +1,105 @@
+<section class="projets-section" id="projets">
+    <h2 class="section-title">Mes Projets</h2>
+    <div class="services-container">
+      <div class="service-card" onclick="activateCard(this)">
+        <i class="icon">&#x1F4BB;</i>
+        <h3>Dashboard Temps Réel</h3>
+        <p>Système de suivi des ventes utilisant Excel, SQL et automatisation.</p>
+        <a href="#">Learn more</a>
+      </div>
+  
+      <div class="service-card" onclick="activateCard(this)">
+        <i class="icon">&#x1F4F1;</i>
+        <h3>App Suivi Santé</h3>
+        <p>Application mobile de suivi nutritionnel et bien-être mental.</p>
+        <a href="#">Learn more</a>
+      </div>
+
+      <div class="service-card" onclick="activateCard(this)">
+        <i class="icon">&#x1F4F1;</i>
+        <h3> Site Pour Gestion d'une Hopital</h3>
+        <p>Application Web  de suivi nutritionnel et bien-être mental.</p>
+        <a href="#">Learn more</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  -----CSS------
+
+  .projets-section {
+  background-color: #000; /* fond noir */
+  color: #fff;            /* texte blanc par défaut */
+  padding: 80px 20px;     /* espacement interne : 80px en haut/bas, 20px gauche/droite */
+  text-align: center;     /* texte centré */
+}
+
+
+.projets-title {
+  font-size: 36px;       /* taille du titre */
+  margin-bottom: 40px;   /* espace sous le titre */
+}
+
+
+.projets-container {
+  display: flex;           /* mise en page flexible en ligne */
+  justify-content: center; /* centrer les cartes horizontalement */
+  flex-wrap: wrap;         /* retour à la ligne si l'espace est insuffisant */
+  gap: 30px;               /* espace entre les cartes */
+}
+
+
+.projets-card {
+  background-color: #1e1e1e;        /* fond gris foncé */
+  color: white;
+  border-radius: 12px;              /* coins arrondis */
+  padding: 30px 20px;               /* espacement intérieur */
+  width: 300px;                     /* largeur fixe */
+  text-align: left;                 /* alignement du texte à gauche */
+  transition: opacity 0.9s ease, box-shadow 0.9s ease, transform 0.9s; /* animation fluide sur hover */
+  cursor: pointer;
+}
+
+
+.projets-card:hover {
+  transform: translateY(-10px) scale(1.1);                     /* effet de "remontée" */
+  box-shadow: 0 20px 35px rgba(255, 255, 255, 0.1); /* ombre légère */
+}
+
+
+.projets-card.highlight {
+  background-color: #ff2c5d; /* fond rose-rouge */
+  color: #fff;               /* texte blanc */
+}
+
+
+.projets-card .icon {
+  font-size: 36px;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.projets-card h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.projets-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.projets-card a {
+  text-decoration: none;
+  font-weight: bold;
+  color: inherit;
+  border-bottom: 1px solid currentColor;
+}
+
+.projets-card.active {
+  background-color: orangered;
+  color: white;
+}
